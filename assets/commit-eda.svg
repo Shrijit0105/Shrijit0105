@@ -114,7 +114,7 @@
     font-size="28"
     font-weight="bold">
 
-    368
+    362
   </text>
 
 
@@ -197,9 +197,9 @@
   
     <rect
       x="90"
-      y="361.7910447761194"
+      y="334.1379310344828"
       width="65"
-      height="118.2089552238806"
+      height="145.86206896551724"
       rx="4"
       fill="#ef4444"
       opacity="0.85">
@@ -226,20 +226,20 @@
 
     <text
       x="122.5"
-      y="351.7910447761194"
+      y="324.1379310344828"
       text-anchor="middle"
       fill="#f8fafc"
       font-family="monospace"
       font-size="11">
 
-      44
+      47
     </text>
     
     <rect
       x="175"
-      y="345.67164179104475"
+      y="300.0"
       width="65"
-      height="134.32835820895522"
+      height="180.0"
       rx="4"
       fill="#ef4444"
       opacity="0.85">
@@ -266,20 +266,20 @@
 
     <text
       x="207.5"
-      y="335.67164179104475"
+      y="290.0"
       text-anchor="middle"
       fill="#f8fafc"
       font-family="monospace"
       font-size="11">
 
-      50
+      58
     </text>
     
     <rect
       x="260"
-      y="356.4179104477612"
+      y="337.2413793103448"
       width="65"
-      height="123.5820895522388"
+      height="142.75862068965517"
       rx="4"
       fill="#ef4444"
       opacity="0.85">
@@ -306,7 +306,7 @@
 
     <text
       x="292.5"
-      y="346.4179104477612"
+      y="327.2413793103448"
       text-anchor="middle"
       fill="#f8fafc"
       font-family="monospace"
@@ -317,9 +317,9 @@
     
     <rect
       x="345"
-      y="353.7313432835821"
+      y="334.1379310344828"
       width="65"
-      height="126.26865671641792"
+      height="145.86206896551724"
       rx="4"
       fill="#ef4444"
       opacity="0.85">
@@ -346,7 +346,7 @@
 
     <text
       x="377.5"
-      y="343.7313432835821"
+      y="324.1379310344828"
       text-anchor="middle"
       fill="#f8fafc"
       font-family="monospace"
@@ -357,9 +357,9 @@
     
     <rect
       x="430"
-      y="345.67164179104475"
+      y="324.82758620689657"
       width="65"
-      height="134.32835820895522"
+      height="155.17241379310343"
       rx="4"
       fill="#ef4444"
       opacity="0.85">
@@ -386,7 +386,7 @@
 
     <text
       x="462.5"
-      y="335.67164179104475"
+      y="314.82758620689657"
       text-anchor="middle"
       fill="#f8fafc"
       font-family="monospace"
@@ -397,9 +397,9 @@
     
     <rect
       x="515"
-      y="308.05970149253733"
+      y="303.1034482758621"
       width="65"
-      height="171.94029850746267"
+      height="176.89655172413794"
       rx="4"
       fill="#ef4444"
       opacity="0.85">
@@ -426,20 +426,20 @@
 
     <text
       x="547.5"
-      y="298.05970149253733"
+      y="293.1034482758621"
       text-anchor="middle"
       fill="#f8fafc"
       font-family="monospace"
       font-size="11">
 
-      64
+      57
     </text>
     
     <rect
       x="600"
-      y="300.0"
+      y="303.1034482758621"
       width="65"
-      height="180.0"
+      height="176.89655172413794"
       rx="4"
       fill="#ef4444"
       opacity="0.85">
@@ -466,13 +466,13 @@
 
     <text
       x="632.5"
-      y="290.0"
+      y="293.1034482758621"
       text-anchor="middle"
       fill="#f8fafc"
       font-family="monospace"
       font-size="11">
 
-      67
+      57
     </text>
     
 
@@ -609,7 +609,7 @@
     <rect
       x="785"
       y="449"
-      width="166.60000000000002"
+      width="159.25"
       height="6"
       rx="3"
       fill="#60a5fa">
@@ -630,7 +630,7 @@
       font-family="monospace"
       font-size="10">
 
-      68
+      65
     </text>
     
     <text
@@ -640,7 +640,7 @@
       font-family="monospace"
       font-size="11">
 
-      Restraunt_Pred
+      Zomato_Sentiment_Analy
     </text>
 
     <rect
@@ -654,7 +654,7 @@
     <rect
       x="785"
       y="487"
-      width="80.85000000000001"
+      width="73.5"
       height="6"
       rx="3"
       fill="#60a5fa">
@@ -675,7 +675,7 @@
       font-family="monospace"
       font-size="10">
 
-      33
+      30
     </text>
     
     <text
@@ -685,7 +685,7 @@
       font-family="monospace"
       font-size="11">
 
-      Zomato_Sentiment_Analy
+      Restraunt_Pred
     </text>
 
     <rect
@@ -744,7 +744,7 @@
     <rect
       x="785"
       y="563"
-      width="51.449999999999996"
+      width="49.0"
       height="6"
       rx="3"
       fill="#60a5fa">
@@ -765,7 +765,7 @@
       font-family="monospace"
       font-size="10">
 
-      21
+      20
     </text>
     
 
