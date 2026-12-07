@@ -220,7 +220,7 @@
     font-size="25"
     font-weight="bold">
 
-    4,100,923
+    4,105,507
 
   </text>
 
@@ -261,7 +261,7 @@
         <animate
           attributeName="stroke-dashoffset"
           from="138"
-          to="4.1255405185613085"
+          to="4.275017921050903"
           dur="1.2s"
           begin="0.0s"
           fill="freeze"/>
@@ -309,7 +309,7 @@
         <animate
           attributeName="width"
           from="0"
-          to="417.14505490593217"
+          to="416.67929198513116"
           dur="1.4s"
           begin="0.0s"
           fill="freeze"/>
@@ -328,7 +328,7 @@
         <animate
           attributeName="cx"
           from="280"
-          to="697.1450549059322"
+          to="696.6792919851312"
           dur="1.4s"
           begin="0.0s"
           fill="freeze"/>
@@ -353,7 +353,7 @@
         font-size="15"
         font-weight="bold">
 
-        97.0%
+        96.9%
 
       </text>
 
@@ -405,7 +405,7 @@
         <animate
           attributeName="stroke-dashoffset"
           from="138"
-          to="136.32344182029266"
+          to="136.3253137797597"
           dur="1.2s"
           begin="0.18s"
           fill="freeze"/>
@@ -453,7 +453,7 @@
         <animate
           attributeName="width"
           from="0"
-          to="5.224058096189565"
+          to="5.2182251790095595"
           dur="1.4s"
           begin="0.18s"
           fill="freeze"/>
@@ -472,7 +472,7 @@
         <animate
           attributeName="cx"
           from="280"
-          to="285.22405809618954"
+          to="285.21822517900955"
           dur="1.4s"
           begin="0.18s"
           fill="freeze"/>
@@ -549,7 +549,7 @@
         <animate
           attributeName="stroke-dashoffset"
           from="138"
-          to="136.60806164856058"
+          to="136.575330160197"
           dur="1.2s"
           begin="0.36s"
           fill="freeze"/>
@@ -597,7 +597,7 @@
         <animate
           attributeName="width"
           from="0"
-          to="4.3371992110068875"
+          to="4.439188631270145"
           dur="1.4s"
           begin="0.36s"
           fill="freeze"/>
@@ -616,7 +616,7 @@
         <animate
           attributeName="cx"
           from="280"
-          to="284.33719921100686"
+          to="284.43918863127016"
           dur="1.4s"
           begin="0.36s"
           fill="freeze"/>
@@ -656,7 +656,7 @@
         font-family="monospace"
         font-size="10">
 
-        41,364 BYTES
+        42,384 BYTES
 
       </text>
 
@@ -693,7 +693,7 @@
         <animate
           attributeName="stroke-dashoffset"
           from="138"
-          to="137.23578667534113"
+          to="137.23663995701384"
           dur="1.2s"
           begin="0.54s"
           fill="freeze"/>
@@ -741,7 +741,7 @@
         <animate
           attributeName="width"
           from="0"
-          to="2.381244417415299"
+          to="2.378585641188774"
           dur="1.4s"
           begin="0.54s"
           fill="freeze"/>
@@ -760,7 +760,7 @@
         <animate
           attributeName="cx"
           from="280"
-          to="282.3812444174153"
+          to="282.37858564118875"
           dur="1.4s"
           begin="0.54s"
           fill="freeze"/>
@@ -837,7 +837,7 @@
         <animate
           attributeName="stroke-dashoffset"
           from="138"
-          to="137.78735957734392"
+          to="137.78759700080892"
           dur="1.2s"
           begin="0.72s"
           fill="freeze"/>
@@ -885,7 +885,7 @@
         <animate
           attributeName="width"
           from="0"
-          to="0.6625752300152917"
+          to="0.6618354322620812"
           dur="1.4s"
           begin="0.72s"
           fill="freeze"/>
@@ -904,7 +904,7 @@
         <animate
           attributeName="cx"
           from="280"
-          to="280.6625752300153"
+          to="280.6618354322621"
           dur="1.4s"
           begin="0.72s"
           fill="freeze"/>
@@ -971,7 +971,7 @@
         cy="530"
         r="22"
         fill="none"
-        stroke="#f34b7d"
+        stroke="#f1e05a"
         stroke-width="4"
         stroke-linecap="round"
         stroke-dasharray="138"
@@ -981,7 +981,7 @@
         <animate
           attributeName="stroke-dashoffset"
           from="138"
-          to="137.92627074441535"
+          to="137.8737481144229"
           dur="1.2s"
           begin="0.8999999999999999s"
           fill="freeze"/>
@@ -1000,7 +1000,7 @@
         font-weight="bold"
         letter-spacing="1">
 
-        C++
+        JavaScript
 
       </text>
 
@@ -1024,12 +1024,12 @@
         width="0"
         height="6"
         rx="3"
-        fill="#f34b7d">
+        fill="#f1e05a">
 
         <animate
           attributeName="width"
           from="0"
-          to="0.22973608624204842"
+          to="0.3933935565083679"
           dur="1.4s"
           begin="0.8999999999999999s"
           fill="freeze"/>
@@ -1043,12 +1043,12 @@
         cx="280"
         cy="530"
         r="3"
-        fill="#f34b7d">
+        fill="#f1e05a">
 
         <animate
           attributeName="cx"
           from="280"
-          to="280.22973608624204"
+          to="280.3933935565084"
           dur="1.4s"
           begin="0.8999999999999999s"
           fill="freeze"/>
@@ -1068,7 +1068,7 @@
       <text
         x="760"
         y="535"
-        fill="#f34b7d"
+        fill="#f1e05a"
         font-family="monospace"
         font-size="15"
         font-weight="bold">
@@ -1088,7 +1088,7 @@
         font-family="monospace"
         font-size="10">
 
-        2,191 BYTES
+        3,756 BYTES
 
       </text>
 
@@ -1115,7 +1115,7 @@
         cy="598"
         r="22"
         fill="none"
-        stroke="#f1e05a"
+        stroke="#f34b7d"
         stroke-width="4"
         stroke-linecap="round"
         stroke-dasharray="138"
@@ -1125,7 +1125,7 @@
         <animate
           attributeName="stroke-dashoffset"
           from="138"
-          to="137.99353901548506"
+          to="137.92635306674669"
           dur="1.2s"
           begin="1.08s"
           fill="freeze"/>
@@ -1144,7 +1144,7 @@
         font-weight="bold"
         letter-spacing="1">
 
-        JavaScript
+        C++
 
       </text>
 
@@ -1168,12 +1168,12 @@
         width="0"
         height="6"
         rx="3"
-        fill="#f1e05a">
+        fill="#f34b7d">
 
         <animate
           attributeName="width"
           from="0"
-          to="0.0201320531987555"
+          to="0.22947957462988125"
           dur="1.4s"
           begin="1.08s"
           fill="freeze"/>
@@ -1187,12 +1187,12 @@
         cx="280"
         cy="598"
         r="3"
-        fill="#f1e05a">
+        fill="#f34b7d">
 
         <animate
           attributeName="cx"
           from="280"
-          to="280.0201320531988"
+          to="280.22947957462986"
           dur="1.4s"
           begin="1.08s"
           fill="freeze"/>
@@ -1212,12 +1212,12 @@
       <text
         x="760"
         y="603"
-        fill="#f1e05a"
+        fill="#f34b7d"
         font-family="monospace"
         font-size="15"
         font-weight="bold">
 
-        0.0%
+        0.1%
 
       </text>
 
@@ -1232,7 +1232,7 @@
         font-family="monospace"
         font-size="10">
 
-        192 BYTES
+        2,191 BYTES
 
       </text>
 
