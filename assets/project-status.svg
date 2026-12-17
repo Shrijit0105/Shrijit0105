@@ -274,7 +274,7 @@ xmlns="http://www.w3.org/2000/svg">
 </text>
 
 <text x="180" y="565" class="value">
-  952
+  960
 </text>
 
 <text x="500" y="565" class="label">
@@ -290,7 +290,7 @@ xmlns="http://www.w3.org/2000/svg">
 </text>
 
 <text x="180" y="590" class="value">
-  b4440e6
+  ffe32b1
 </text>
 
 <text x="500" y="590" class="label">
@@ -304,7 +304,7 @@ xmlns="http://www.w3.org/2000/svg">
 <!-- Footer -->
 
 <text x="45" y="625" class="small">
-  16 Dec 2026 23:38 • github-actions[bot]
+  17 Dec 2026 20:59 • github-actions[bot]
 </text>
 
 <rect
