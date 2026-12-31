@@ -114,7 +114,7 @@
     font-size="28"
     font-weight="bold">
 
-    372
+    376
   </text>
 
 
@@ -197,9 +197,9 @@
   
     <rect
       x="90"
-      y="371.42857142857144"
+      y="387.1875"
       width="65"
-      height="108.57142857142857"
+      height="92.8125"
       rx="4"
       fill="#ef4444"
       opacity="0.85">
@@ -226,20 +226,20 @@
 
     <text
       x="122.5"
-      y="361.42857142857144"
+      y="377.1875"
       text-anchor="middle"
       fill="#f8fafc"
       font-family="monospace"
       font-size="11">
 
-      38
+      33
     </text>
     
     <rect
       x="175"
-      y="302.8571428571429"
+      y="308.4375"
       width="65"
-      height="177.14285714285714"
+      height="171.5625"
       rx="4"
       fill="#ef4444"
       opacity="0.85">
@@ -266,20 +266,20 @@
 
     <text
       x="207.5"
-      y="292.8571428571429"
+      y="298.4375"
       text-anchor="middle"
       fill="#f8fafc"
       font-family="monospace"
       font-size="11">
 
-      62
+      61
     </text>
     
     <rect
       x="260"
-      y="331.42857142857144"
+      y="300.0"
       width="65"
-      height="148.57142857142856"
+      height="180.0"
       rx="4"
       fill="#ef4444"
       opacity="0.85">
@@ -306,20 +306,20 @@
 
     <text
       x="292.5"
-      y="321.42857142857144"
+      y="290.0"
       text-anchor="middle"
       fill="#f8fafc"
       font-family="monospace"
       font-size="11">
 
-      52
+      64
     </text>
     
     <rect
       x="345"
-      y="351.42857142857144"
+      y="359.0625"
       width="65"
-      height="128.57142857142858"
+      height="120.9375"
       rx="4"
       fill="#ef4444"
       opacity="0.85">
@@ -346,20 +346,20 @@
 
     <text
       x="377.5"
-      y="341.42857142857144"
+      y="349.0625"
       text-anchor="middle"
       fill="#f8fafc"
       font-family="monospace"
       font-size="11">
 
-      45
+      43
     </text>
     
     <rect
       x="430"
-      y="322.8571428571429"
+      y="325.3125"
       width="65"
-      height="157.14285714285714"
+      height="154.6875"
       rx="4"
       fill="#ef4444"
       opacity="0.85">
@@ -386,7 +386,7 @@
 
     <text
       x="462.5"
-      y="312.8571428571429"
+      y="315.3125"
       text-anchor="middle"
       fill="#f8fafc"
       font-family="monospace"
@@ -397,9 +397,9 @@
     
     <rect
       x="515"
-      y="317.1428571428571"
+      y="319.6875"
       width="65"
-      height="162.85714285714286"
+      height="160.3125"
       rx="4"
       fill="#ef4444"
       opacity="0.85">
@@ -426,7 +426,7 @@
 
     <text
       x="547.5"
-      y="307.1428571428571"
+      y="309.6875"
       text-anchor="middle"
       fill="#f8fafc"
       font-family="monospace"
@@ -437,9 +437,9 @@
     
     <rect
       x="600"
-      y="300.0"
+      y="302.8125"
       width="65"
-      height="180.0"
+      height="177.1875"
       rx="4"
       fill="#ef4444"
       opacity="0.85">
@@ -466,7 +466,7 @@
 
     <text
       x="632.5"
-      y="290.0"
+      y="292.8125"
       text-anchor="middle"
       fill="#f8fafc"
       font-family="monospace"
@@ -564,7 +564,7 @@
     <rect
       x="785"
       y="411"
-      width="215.6"
+      width="220.5"
       height="6"
       rx="3"
       fill="#60a5fa">
@@ -585,7 +585,7 @@
       font-family="monospace"
       font-size="10">
 
-      88
+      90
     </text>
     
     <text
@@ -609,7 +609,7 @@
     <rect
       x="785"
       y="449"
-      width="159.25"
+      width="161.70000000000002"
       height="6"
       rx="3"
       fill="#60a5fa">
@@ -630,7 +630,7 @@
       font-family="monospace"
       font-size="10">
 
-      65
+      66
     </text>
     
     <text
@@ -654,7 +654,7 @@
     <rect
       x="785"
       y="487"
-      width="120.05"
+      width="122.5"
       height="6"
       rx="3"
       fill="#60a5fa">
@@ -675,7 +675,7 @@
       font-family="monospace"
       font-size="10">
 
-      49
+      50
     </text>
     
     <text
@@ -744,7 +744,7 @@
     <rect
       x="785"
       y="563"
-      width="71.05"
+      width="73.5"
       height="6"
       rx="3"
       fill="#60a5fa">
@@ -765,7 +765,7 @@
       font-family="monospace"
       font-size="10">
 
-      29
+      30
     </text>
     
 
